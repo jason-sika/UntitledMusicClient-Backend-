@@ -1,0 +1,45 @@
+# Dependencies
+node_modules/
+
+# Build output
+.output
+.vercel
+.netlify
+.wrangler
+/.svelte-kit
+/build
+
+# Env / secrets
+.env
+.env.*
+!.env.example
+!.env.test
+
+# Vite
+vite.config.js.timestamp-*
+vite.config.ts.timestamp-*
+
+# Database
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# User-uploaded content (keep the folders, not the files)
+uploads/pfps/*
+uploads/banners/*
+!uploads/pfps/.gitkeep
+!uploads/banners/.gitkeep
+
+# OS / editor junk
+._*
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+
+# Logs
+*.log
+npm-debug.log*
